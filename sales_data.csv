@@ -1,0 +1,11 @@
+SaleID,CustomerID,Product,Amount,Date
+1,C001,Laptop,1200.0,2025-01-10
+2,C002,Mouse,25.5,2025-01-11
+3,,Keyboard,45.0,2025-01-12
+4,C003,Monitor,,2025-01-13
+5,C004,Headset,80.0,2025-01-14
+6,,Webcam,,2025-01-15
+7,C002,Mousepad,12.0,2025-01-16
+8,C005,Laptop,1300.0,2025-01-17
+9,C006,Monitor,250.0,2025-01-18
+10,C003,Docking Station,,2025-01-19
